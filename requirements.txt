@@ -1,0 +1,2 @@
+# SecureFileWatch uses the Python standard library only.
+# No third-party runtime dependencies are required.
