@@ -1,2 +1,0 @@
-# SecureFileWatch uses the Python Standard Library only (hashlib, json, os, time, argparse, pathlib, unittest).
-# No external third-party dependencies required.
